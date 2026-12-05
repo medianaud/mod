@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "donutpayalert",
+  "version": "1.0.0",
+  "name": "Donut Pay Alert",
+  "description": "Shows a notification and plays a sound when someone pays you on DonutSMP.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.payalert.PayAlert"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
